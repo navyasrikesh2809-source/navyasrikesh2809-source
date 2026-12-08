@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Navya S — AI Full-Stack Developer</title>
+  <desc id="desc">A burgundy and rose developer profile banner with a subtle animated orbital motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17090f"/>
+      <stop offset=".52" stop-color="#421326"/>
+      <stop offset="1" stop-color="#210b16"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9d4967" stop-opacity=".15"/>
+      <stop offset=".5" stop-color="#f0b6c9" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#9d4967" stop-opacity=".15"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#a74368" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#a74368" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="1020" cy="175" r="245" fill="url(#glow)"/>
+  <g fill="none" stroke="#d88ca8" stroke-opacity=".23">
+    <ellipse cx="1010" cy="178" rx="155" ry="64" transform="rotate(-28 1010 178)"/>
+    <ellipse cx="1010" cy="178" rx="155" ry="64" transform="rotate(34 1010 178)"/>
+    <ellipse cx="1010" cy="178" rx="155" ry="64" transform="rotate(90 1010 178)"/>
+  </g>
+  <g fill="#f0b6c9">
+    <circle cx="879" cy="103" r="3"/>
+    <circle cx="1139" cy="230" r="3"/>
+    <circle cx="1010" cy="23" r="2.5"/>
+  </g>
+  <circle cx="1010" cy="178" r="8" fill="#f0b6c9">
+    <animate attributeName="r" values="6;10;6" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".65;1;.65" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M70 282 H1130" stroke="url(#line)" stroke-width="1"/>
+  <text x="82" y="95" fill="#e6a9bf" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="5">DEVELOPER PROFILE / 2026</text>
+  <text x="78" y="177" fill="#fff4f7" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-2">NAVYA S</text>
+  <text x="82" y="220" fill="#f0b6c9" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="1.5">AI FULL-STACK DEVELOPER</text>
+  <text x="82" y="254" fill="#e8d2da" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1">BUILDING INTELLIGENT APPLICATIONS · EXPLORING CONNECTED SYSTEMS</text>
+  <text x="82" y="322" fill="#c98aa2" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">CHENNAI, INDIA</text>
+  <text x="1110" y="322" fill="#c98aa2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" letter-spacing="2">01 — 08</text>
+</svg>

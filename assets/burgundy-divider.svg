@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="img" aria-label="Burgundy ornamental divider">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#6d203d" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a64c6b"/>
+      <stop offset="1" stop-color="#6d203d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 12 H900" stroke="url(#g)" stroke-width="1.4"/>
+  <path d="M440 12 l10 -7 10 7 -10 7z" fill="#9d4967"/>
+  <circle cx="420" cy="12" r="2" fill="#c887a0"/>
+  <circle cx="480" cy="12" r="2" fill="#c887a0"/>
+</svg>
