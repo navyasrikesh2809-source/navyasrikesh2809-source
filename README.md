@@ -67,25 +67,6 @@ A rescue-coordination project exploring communication when conventional connecti
 
 > The web demo is a web interface; it does not itself provide the project's device-to-device mesh connectivity.
 
-## 03 / Experience
-
-**Networking CCNA Intern** · Techbiz  
-*November 2026 – Present*
-
-- Practising network configuration, troubleshooting, and monitoring in Cisco lab environments.
-- Resume-reported work includes resolving 15 LAN connectivity faults and configuring 10 lab topologies.
-
-**Web Development Intern** · Thiranex Technologies · Remote  
-*19 September 2026 – 18 October 2026*
-
-- Developed responsive web pages and worked through mobile and desktop testing.
-- Resume-reported delivery: 8 responsive pages during the one-month internship.
-
-**Independent Tutor**  
-*January 2024 – July 2026*
-
-- Supported school students across elementary, middle, and higher-secondary levels.
-- Helped learners strengthen subject understanding through structured practice.
 
 ## 04 / Technical Toolkit
 
@@ -98,14 +79,6 @@ A rescue-coordination project exploring communication when conventional connecti
 | **Tools & delivery** | Git, GitHub, Docker, Postman, VS Code, automated testing, CI/CD concepts |
 | **Networking & security** | TCP/IP, OSI model, LAN/WAN, VLANs, subnetting, Cisco Packet Tracer, network defense, encryption |
 
-## 05 / Certifications
-
-- **NPTEL — Cloud Computing** · 85% · Elite + Silver
-- **Oracle — Agentic AI Foundations Associate**
-- **MongoDB — Introduction to AI and Vector Search**
-- **MongoDB — Using Vector Search for Semantic Search**
-- **Cisco Networking Academy — Network Defense**
-- **Cisco Networking Academy — Industrial Networking Essentials**
 
 ## 06 / Recognition
 
